@@ -13,8 +13,8 @@ Some prepositions across different Romance languages are used in a particular wa
 |                              State in a place                              | 🇪🇸 Spanish<br/> 🇵🇹 Portuguese<br/>🇦🇩 Catalan |       - Paula está en la escuela.<br/>- Paula está na escola.<br/>- La Paula és a l'escola.      |           Paula èst ad la escòla.<br/>[Paula is at school.]           |       Ad       |
 |                             Rooms and buildings                            |                🇮🇹 Italian               |                                        - Vado in bagno.                                        |            - Vado ad lo bannîo.<br/>[I go to the bathroom.]           |       Ad       |
 
-## 10.2.2. Dès (de) vs Dà
-Although “dès (de)” and “dà” have some of the same uses, “dà” has many uses particular to Italian that make it not a perfect cognate with prepositions that are otherwise equivalent in other languages.
+## 10.2.2. Dès (de) vs Da
+Although “dès (de)” and “da” have some of the same uses, “da” has many uses particular to Italian that make it not a perfect cognate with prepositions that are otherwise equivalent in other languages.
 
 The following table lists particular uses of “da” in Italian and recommendations for Neolatin equivalents.
 
