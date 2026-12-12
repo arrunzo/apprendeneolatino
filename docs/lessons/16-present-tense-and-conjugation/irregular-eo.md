@@ -47,7 +47,7 @@ In regards to the form "estao", there are reasons behind the evolution and its a
 
 It had to evolve into "estao", pronounced later as "estau" (similar to Occitan "estau" and Romanian "stau"), then "estou" (like Portuguese "estou") and then "estò" (like Italian "sto", which does not directly continue the Latin form). In Neolatin, it would be possible to pronounce [estaw], but it is convenient to write "estao" in order to preserve the morpheme /o/, which marks the first person in the present indicative (canto, como, vendo, uno).
 
-## 16.5.3. Intercalated Verbs
+## 16.5.3. "Intercalated Verbs"
 
 ### Explanation
 In the interest of putting certain verbs in one category, these verbs are called "intercalated verbs". This refers to the fact that, in certain like Spanish and Italian, there an insertion of /g/ in the first person conjugation. For example, conjugations like "tengo" and "vengo", in Spanish.
