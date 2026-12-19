@@ -2,18 +2,18 @@
 sidebar_position: 2
 ---
 
-# 19.2. Other Ways of Expressing The Future ✅
+# 19.2. Other Ways of Expressing The Future
 
 Besides the future tense, there are two other ways of expressing the future in Neolatin.
 
-1. The Present Tense
+## 1. The Present Tense
 
 Use the present tense to indicate that an action is in the immediate future.
 |                                          |                         |
 |------------------------------------------|-------------------------|
 | Torno plus tarde. / Tornarai plus tarde. | I will come back later. |
 
-2. The Periphrastic Future: “Vàdere” + Infinitive
+## 2. The Periphrastic Future: “Vàdere” + Infinitive
 
 This construction is mostly interchangeable with the future tense. However, the difference is that it is used for actions that are already decided or certain in the near future, whereas the future tense is more general.
 |                                        |                                            |
@@ -30,6 +30,8 @@ Compare the phrase “I am going to eat” in different languages:
 |:----------:|:-----------:|:-------:|:----------:|:--------------:|:----------------:|:----------:|
 |  Vou comer | Voy a comer |    ∅    | Vau manjar | Je vais manger | *Vado a mangiare | *Voi mânca |
 
+In Portuguese the construction "ir + infinitive" can be interpreted as both the near future or, unlike other languages, as a positive imperative. For example, "vamos comer" can mean both "we are going to eat" and "let's eat".
+
 Spanish has this construction, but it is mandatory to use the preposition “a” (ex: “Voy a comer”).
 
 Catalan does not use such a construction for the future, but rather it uses it as its version of the simple past (ex: “Vaig menjar” means “I ate” instead of “I am going to eat”). However, most Catalan speakers speak Spanish, which does use a similar construction for the future.
@@ -42,4 +44,4 @@ In addition, there is another construction that is more common in Romanian, whic
 
 In regards to Neolatin, the consensus is that the periphrastic construction of “vàdere” and the infinitive is allowed, without an obligatory preposition like in Spanish. Therefore, a phrase like “Vado mangîare” instead of “Vado ad mangîare”.
 
-When there is physical movement, given that these languages use the same form, one solution is to use the same construction, without a preposition. However, given that Italian only uses “andare a” when there is physical movement, another solution is to reserve the use of a preposition only when there is physical movement. Therefore, with all this in mind, two solutions when there is physical movement involved are both “Vado lègere” and “Vado ad lègere”.
+When there is physical movement, given that these languages use the same form, one solution is to use the same construction, without a preposition. However, given that Italian only uses “andare a” when there is physical movement, another solution is to reserve the use of a preposition only when there is physical movement. This also applies to Catalan. Therefore, with all this in mind, two solutions when there is physical movement involved are both “Vado lègere” and “Vado ad lègere”.
