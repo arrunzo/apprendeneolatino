@@ -4,17 +4,13 @@ sidebar_position: 8
 
 # 16.8. REGIONAL: Change In Stress
 ## 16.8.1. Change in Stress?
-The verbs below have a change in stress if one wants to follow the stress pattern seen in Latin or Italian.  In some verbs, this not only corresponds to a change in stress, but also the pronunciation of an open vowel. That being said, this is optional and more for informational purposes, like if someone wants to learn about Latin pronunciation or understand Italian pronunciation. It is worth noting that some verbs, like "evaporare" in Italian, accept both irregular and regular stress, but the irregular stress is more common in speech. 
+The verbs below have a change in stress if one wants to follow the stress pattern seen in Latin or Italian.  In some verbs, this not only corresponds to a change in stress, but also the pronunciation of an open vowel. That being said, this is optional and more for informational purposes, like if someone wants to learn about Latin pronunciation or understand Italian pronunciation.
 
 **The majority of modern Romance languages simply use regular stress**, which is to say, penultimate stress (the second to last syllable). 
 
-The common thread is that verbs derived from nouns retain the same stress in both the infinitive and conjugations as the base noun. Some shortcuts in pronunciation are the changes in stress for verbs ending in -icare or -itare.
+The common thread is that verbs derived from nouns retain the same stress in both the infinitive and conjugations as the base noun or adjective. Some shortcuts in pronunciation are the changes in stress for verbs ending in -icare or -itare.
 
-:::note
-
-Some verbs in Italian notably have stress that differ from Latin: "evitare", "educare" and "soffocare".
-
-:::
+Note that even in a language like Italian, there are verbs that have stress that are different from Latin: "evitare", "educare" and "soffocare". Or language authorities will prescribe a different stress, whereas most speakers use a different stress, like in the verb. For example, the prescribed stress in "evapóra" compared to the most common usage "evàpora" for the verb "evaporare".
 
 
 ## 16.8.2. Change in Stress + Open E
@@ -77,11 +73,12 @@ Some verbs in Italian notably have stress that differ from Latin: "evitare", "ed
 |    Continuare  |    Contínuo / Continúo   |    Contínuas / Continúas   |    Contínua / Continúa   |    Continuamos  |    Continuates  |    Contínuan / Continúan   |
 |    Debilitare  |    Debílito / Debilito   |    Debílitas / Debilitas   |    Debílita / Debilita   |    Debilitamos  |    Debilitates  |    Debílitan / Debilitan   |
 |     Digitare   |      Dígito / Digito     |      Dígitas / Digitas     |      Dígita / Digita     |     Digitamos   |     Digitates   |      Dígitan / Digitan     |
+|    Discrepare   |     Díscrepo / Discrèpo    |     Díscrepas / Discrèpas    |     Díscrepa / Discrèpa    |    Discrepamos   |    Discrepates   |     Díscrepan / Discrèpan    |
 |    Dissipare   |     Díssipo / Dissipo    |     Díssipas / Dissipas    |     Díssipa / Dissipa    |    Dissipamos   |    Dissipates   |     Díssipan / Dissipan    |
 |     Dubitare   |      Dúbito / Dubito     |      Dúbitas / Dubitas     |      Dúbita / Dubita     |     Dubitamos   |     Dubitates   |      Dúbitan / Dubitan     |
 |    Enumerare   |     Enúmero / Enumero    |     Enúmeras / Enumeras    |     Enúmera / Enumera    |    Enumeramos   |    Enumerates   |     Enúmeran / Enumeran    |
 |    Evaporare   |     Evàporo / Evaporo    |     Evàporas / Evaporas    |     Evàpora / Evapora    |    Evaporamos   |    Evaporates   |     Evàporan / Evaporan    |
-|    Exagerare   |     Exàgero / Exagero    |     Exàgeras / Exageras    |     Exàgera / Exagera    |    Exageramos   |    Exagerates   |     Exàgeran / Exageran    |
+|    Exagerare   |     Exàgero / Exagèro    |     Exàgeras / Exagèras    |     Exàgera / Exagèra    |    Exageramos   |    Exagerates   |     Exàgeran / Exagèran    |
 |    Examinare   |     Exàmino / Examino    |     Exàminas / Examinas    |     Exàmina / Examina    |    Examinamos   |    Examinates   |     Exàminan / Examinan    |
 |    Fabricare   |     Fàbrico / Fabrico    |     Fàbricas / Fabricas    |     Fàbrica / Fabrica    |    Fabricamos   |    Fabricates   |     Fàbrican / Fabrican    |
 |    Facilitare  |    Facílito / Facilito   |    Facílitas / Facilitas   |    Facílita / Facilita   |    Facilitamos  |    Facilitates  |    Facílitan / Facilitan   |
