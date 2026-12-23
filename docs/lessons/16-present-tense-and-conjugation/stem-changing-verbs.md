@@ -235,6 +235,12 @@ In addition, there are common verbs whose root stress is always closed:
 |    Reprèndere  | **Reprèndo** | **Reprèndes** | **Reprènde** |    Reprendemos  |    Reprendetes  | **Reprènden** |
 |    Apprèndere  | **Apprèndo** | **Apprèndes** | **Apprènde** |    Apprendemos  |    Apprendetes  | **Apprènden** |
 
+### Sequire
+|            |    **Èo**    |     **Tu**    | **Elle/Ella** |     Nós     |     Vós     |      **Ellos/Ellas**      |
+|:----------:|:------------:|:-------------:|:-------------:|:-----------:|:-----------:|:-------------------------:|
+|   Sequire  |   **Sèquo**  |   **Sèques**  |   **Sèque**   |   Sequimos  |   Sequites  |    **Sèquen / Sèquon**    |
+| Consequire | **Consèquo** | **Consèques** |  **Consèque** | Consequimos | Consequites | **Consèquen / Consèquon** |
+| Persequire | **Persèquo** | **Persèques** |  **Persèque** | Persequimos | Persequites | **Persèquen / Persèquon** |
 
 ### Testare
 |               |        Èo       |         Tu       |     Elle/Ella   |       Nós      |       Vós      |    Ellos/Ellas   |
