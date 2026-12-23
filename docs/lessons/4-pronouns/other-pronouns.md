@@ -1,12 +1,12 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
 ---
 
-# 4.4. Other Pronouns (Hi and Ne)
+# 4.5. Other Pronouns (Hi and Ne)
 
 The pronouns **hi** and **ne** replace previously mentioned information.
 
-## 4.4.1. The Pronoun "Hi"
+## 4.5.1. The Pronoun "Hi"
 ### The Pronominal "Hi"
 The pronominal **hi** refers to previously mentioned information that comes after the prepositions **ad**, **en** or **sopre**.
 
@@ -61,7 +61,7 @@ But with “èssere-hi”, the conjugation must agree with the **quantity** of t
 | Hi son doos libros. | There are two books. |
 
 
-## 4.4.2. The Pronoun "Ne"
+## 4.5.2. The Pronoun "Ne"
 
 ### The Pronominal "Ne"
 |  |  |
