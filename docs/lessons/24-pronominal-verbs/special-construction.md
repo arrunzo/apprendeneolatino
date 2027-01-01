@@ -3,82 +3,77 @@ sidebar_position: 6
 ---
 
 # 24.6. Special Construction: Se + Transitive Verb
-🚧 **EN CONSTRUCTIONE**
 
-## 🇬🇧 🇺🇸 ENGLISH
-Under construction 🙂
+## 24.6.1. Special Construction?
 
-In the meantime, join the [Discord server](https://discord.gg/d6rX7DQ9mF) and look at the ["Essential Neolatin Grammar"](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (only in Neolatin).
+This construction is referred to as a "special construction" because of how it is made. It is equivalent in meaning to passive constructions.
 
-I'm working on a lot of things behind the scenes, and I will update this site with the final versions of the lessons as time goes on. My attention is currently on the English version of the lessons so non-native speakers of Romance languages can learn. Versions in other languages will be addressed in the future. Thank you for your patience. 🙏
+Formula:
 
-## 🇪🇸 🇲🇽 ESPAÑOL
-En construcción 🙂
+**Se + Indirect Object Pronoun + Conjugated Verb (Third Person Singular) + Noun**
 
-Mientras tanto, únete al [servidor de Discord](https://discord.gg/d6rX7DQ9mF) y mira la ["Gramática neolatina esencial"](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (sólo en neolatín).
+|             Example            |            Translation            |
+|:------------------------------:|:---------------------------------:|
+|  Se te entiende perfectamente. |   You are understood perfectly.   |
+| ¡A eso se le llama estrategia! |      That is called strategy!     |
+|  No se les entiende para nada. | They cannot be understood at all. |
 
-Estoy trabajando en muchas cosas entre bambalinas y actualizaré este sitio con las versiones finales de las lecciones a medida que pase el tiempo. Actualmente estoy trabajando en la versión inglesa de las lecciones para que los hablantes no nativos de lenguas romances puedan aprender. Las versiones en otros idiomas se abordarán en el futuro. Gracias por tu paciencia. 🙏
-
-## 🇵🇹 🇧🇷 PORTUGUÊS
-Em construção 🙂
-
-Enquanto isso, junte-se ao [servidor do Discord](https://discord.gg/d6rX7DQ9mF) e confira a ["Gramática neolatina essencial"](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (somente em neolatim).
-
-Estou trabalhando em muitas coisas nos bastidores e atualizarei este site com as versões finais das lições conforme o tempo passar. Atualmente, estou trabalhando na versão inglesa das lições para que os falantes não nativos de línguas românicas possam aprender. Outras versões em outros idiomas serão abordadas no futuro. Obrigado pela sua paciência. 🙏
-
-## 🇮🇹 ITALIANO
-In costruzione 🙂
-
-Nel frattempo, unisciti al [server Discord](https://discord.gg/d6rX7DQ9mF) e dai un'occhiata alla ["Grammatica neolatina essenziale"](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (solo in neolatino).
-
-Sto lavorando a molte cose dietro le quinte e aggiornerò questo sito con le versioni finali delle lezioni man mano che passerà il tempo. Attualmente sto lavorando sulla versione inglese delle lezioni, in modo che anche chi non è madrelingua di lingue romanze possa impararle. Le versioni in altre lingue saranno prese in considerazione in futuro. Grazie per la tua pazienza. 🙏
-
-## 🇫🇷 🏴󠁣󠁡󠁱󠁣󠁿 FRANÇAIS
-En construction 🙂
-
-En attendant, rejoignez le [serveur Discord](https://discord.gg/d6rX7DQ9mF) et regardez la [« Grammaire néo-latine essentielle »](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (seulement en néolatin).
-
-Je travaille sur beaucoup de choses en coulisses et je mettrai à jour ce site avec les versions finales des leçons au fil du temps. Je travaille actuellement sur une version anglaise des leçons afin que les locuteurs non natifs de langues romanes puissent apprendre. D’autres versions linguistiques seront abordées à l’avenir. Merci pour votre patience. 🙏
-
-## 🇷🇴 ROMÂNĂ
-În construcție 🙂
-
-Între timp, alătură-te [serverului Discord](https://discord.gg/d6rX7DQ9mF) și consultă [„Gramatica neolatină esențială”](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (doar în neolatină).
-
-Lucrez la o mulțime de lucruri în culise și voi actualiza acest site cu versiunile finale ale lecțiilor pe măsură ce trece timpul. În prezent, lucrez la o versiune în limba engleză a lecțiilor, astfel încât și vorbitorii care nu sunt vorbitori nativi de limbi romanice să poată învăța. Alte versiuni lingvistice vor fi abordate în viitor. Vă mulțumesc pentru răbdare. 🙏
-
-## 🇩🇪 DEUTSCH
-Im Aufbau 🙂
-
-In der Zwischenzeit könnt ihr euch auf dem [Discord-Server](https://discord.gg/d6rX7DQ9mF) anmelden und euch die [„Grundlegende neulateinische Grammatik“](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (nur auf Neulatein) ansehen.
-
-Ich arbeite im Hintergrund an vielen Dingen und werde diese Seite nach und nach mit den finalen Versionen der Lektionen aktualisieren. Mein Fokus liegt derzeit auf der englischen Version der Lektionen, damit auch Nicht-Romanische-Muttersprachler lernen können. Versionen in anderen Sprachen werden in Zukunft hinzugefügt. Vielen Dank für eure Geduld. 🙏
-
-## 🇵🇱 POLSKI
-W budowie 🙂
-
-W międzyczasie dołącz do [serwera Discord](https://discord.gg/d6rX7DQ9mF) i sprawdź [„Podstawową gramatykę neołacińską”](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (tylko w języku neołacińskim).
-
-Pracuję nad wieloma rzeczami za kulisami i będę aktualizować tę stronę o finalne wersje lekcji w miarę upływu czasu. Obecnie skupiam się na wersji angielskiej lekcji, aby osoby nieznające języków romańskich mogły się jej nauczyć. Wersje w innych językach zostaną omówione w przyszłości. Dziękuję za cierpliwość. 🙏
+Firstly, notice that the conjugation must **always be in the third person singular**. Optionally, for emphasis, an explicit indirect object can appear. For example: "Se te entiende" or "Se te entiende a ti". As another example, "Se le llama estrategia" or "A eso se le llama estrategia".
 
 
-## 🇷🇺 РУССКИЙ
-В разработке 🙂
+Secondly, **it is only used in Spanish and Catalan**.
 
-А пока присоединяйтесь к [серверу Discord](https://discord.gg/d6rX7DQ9mF) и изучите [«Основы неолатинской грамматики»](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing) (только на неолатинском).
+It exists for the following reasons.
 
-Я работаю над многими проектами и буду обновлять этот сайт, публикуя финальные версии уроков по мере их появления. Сейчас я работаю над английской версией уроков, чтобы люди, для которых романские языки не являются родными, могли изучать их. Версии на других языках будут добавлены в будущем. Спасибо за терпение. 🙏
+Firstly, compared to a language like French, it is very common to use pronominal constructions in Spanish instead of non-pronominal constructions. For example "son vistos" and "se ven" are both acceptable in Spanish, but "se ven" is more common.
 
-## 🇨🇳 中文
-正在建设中 🙂
+Secondly, in Romance languages, some pronominal constructions can be ambiguous, due to having the same appearance, but different senses. For example, "se construye el puente" in Spanish can mean "the bridge builds itself" (reflexive meaning), "one can construct the bridge" (impersonal meaning) or "the bridge is being built" (passive meaning).
 
-与此同时，请加入 [Discord 服务器](https://discord.gg/d6rX7DQ9mF)并查看[“新拉丁语语法精要”](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing)（仅在新拉丁语中）。
+Thirdly, Spanish is the Romance language that most prominently uses the preposition "a" to indicate animate direct objects. For example: "Veo a Juan" (animate direct object"). However, the indirect object pronoun is obligatory in Spanish even when there is an explicit indirect object, because otherwise, there would be confusion with the direct object. As a consequence, an indirect object pronoun starts to stand in for what would have been a direct object pronoun. Hence, the construction "se te entiende" becomes possible.
 
-我正在幕后进行大量工作，并将随着时间的推移更新此网站的课程最终版本。我目前专注于课程的英文版本，以便非罗曼语母语人士也能学习。其他语言版本将在未来陆续推出。感谢您的耐心等待。🙏
+For all these reasons, this construction arose in Spanish and Catalan.
 
-## 🇯🇵 日本語
-工事中 🙂
+**Avoid this construction in Neolatin**. It is only used in certain languages. Furthermore, to the untrained observer, it can appear as if the target is different. For example, speakers of other languages could interpret "Se te entiende a ti" as "you understand" rather than "you are understood".
 
-その間、[Discord サーバー](https://discord.gg/d6rX7DQ9mF)に参加して[文法文書](https://drive.google.com/file/d/1GyxCbwnWDZKEcV_v0EUyLEaLr3VKktd0/view?usp=sharing)を参照してください（ネオラテン語のみ）。
+Nevertheless, knowing this concept will still be useful, both for those learning Spanish and to avoid miscommunications from Spanish speakers.
 
-現在、舞台裏で様々な作業を進めており、レッスンの最終版をこのサイトで随時更新していきます。現在は、ロマンス語を母国語としない方でも学習できるよう、英語版のレッスンの作成に注力しています。他の言語版については、今後対応していく予定です。今しばらくお待ちください。🙏
+The tenses in this section includes examples in Spanish for the sake of learning.
+
+
+## 24.6.2. Tenses (in Spanish)
+
+
+### Simple Indicative Tenses
+|    Tense    |   Example   |       Translation       |
+|:-----------:|:---------------------------:|:------------------------:|
+|   Present   |  Se les entiende (a ellos)  |    They are understood   |
+|  Preterite  |  Se les entendió (a ellos)  |   They were understood   |
+|  Imperfect  |  Se les entendía (a ellos)  |   They were understood   |
+|    Future   |  Se les entenderá (a ellos) |  They will be understood |
+| Conditional | Se les entendería (a ellos) | They would be understood |
+
+
+### Perfect Indicative Tenses
+|    Tense    |              Example              |           Translation          |
+|:-----------:|:---------------------------------:|:-------------------------------:|
+|   Present   |   Se les ha entendido (a ellos)   |    They have been understood    |
+|  Preterite  |  Se les hubo entendido (a ellos)  |     They had been understood    |
+|  Imperfect  |  Se les había entendido (a ellos) |     They had been understood    |
+|    Future   |  Se les habrá entendido (a ellos) |  They will have been understood |
+| Conditional | Se les habría entendido (a ellos) | They would have been understood |
+
+### Simple Subjunctive Tenses
+|         Tense         |            Example            |             Translation            |
+|:---------------------:|:-----------------------------:|:-----------------------------------:|
+|  Present Subjunctive  |   Para que se les entienda (a ellos)   |    So that they may be understood   |
+| Imperfect Subjunctive | Para que se les entendiera (a ellos) | So that they would be understood |
+
+### Perfect Subjunctive Tenses
+
+|            Tense            |                   Example                   |                    Translations                    |
+|:---------------------------:|:-------------------------------------------:|:--------------------------------------------------:|
+| Present Perfect Subjunctive | El hecho de que no se les haya entendido (a ellos)... | The fact that they may not have been understood... |
+|    Pluperfect Subjunctive   |        Si se les hubiera entendido (a ellos)...       |           If they had been understood...           |
+
+
+
