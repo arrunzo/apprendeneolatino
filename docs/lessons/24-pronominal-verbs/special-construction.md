@@ -33,7 +33,7 @@ Thirdly, Spanish is the Romance language that most prominently uses the preposit
 
 For all these reasons, this construction arose in Spanish and Catalan.
 
-**Avoid this construction in Neolatin**. It is only used in certain languages. Furthermore, to the untrained observer, it can appear as if the target is different. For example, speakers of other languages could interpret "Se te entiende a ti" as "you understand" rather than "you are understood".
+**Avoid this construction in Neolatin**. It is only used in certain languages. Furthermore, to the untrained observer, it can appear as if the target is different. For example, speakers of other languages could interpret "se te entiende a ti" as "you understand" rather than "you are understood".
 
 Nevertheless, knowing this concept will still be useful, both for those learning Spanish and to avoid miscommunications from Spanish speakers.
 
