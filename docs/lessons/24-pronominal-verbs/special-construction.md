@@ -18,7 +18,7 @@ Formula:
 | ¡A eso se le llama estrategia! |      That is called strategy!     |
 |  No se les entiende para nada. | They cannot be understood at all. |
 
-Firstly, notice that the conjugation must **always be in the third person singular**. Optionally, for emphasis, an explicit indirect object can appear. For example: "Se te entiende" or "Se te entiende a ti". As another example, "Se le llama estrategia" or "A eso se le llama estrategia".
+Firstly, notice that the conjugation must **always be in the third person singular**. Optionally, for emphasis, an explicit indirect object can appear. For example: "Se te entiende" or "Se te entiende a ti". As another example, "Se le llama estrategia" or "A eso se le llama estrategia". The only element that meaningfully changes is the indirect object pronoun.
 
 
 Secondly, **it is only used in Spanish and Catalan**.
